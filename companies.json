@@ -1,0 +1,1327 @@
+[
+  {
+    "name": "500 Tech",
+    "location": "Ramat Gan",
+    "website": "https://500tech.com"
+  },
+  {
+    "name": "888 Holdings",
+    "location": "Tel Aviv",
+    "website": "https://www.888.com"
+  },
+  {
+    "name": "Adallom",
+    "location": "Tel Aviv",
+    "website": "https://www.adallom.com"
+  },
+  {
+    "name": "AI21 Labs",
+    "location": "Tel Aviv",
+    "website": "https://www.ai21.com"
+  },
+  {
+    "name": "Aidoc",
+    "location": "Tel Aviv",
+    "website": "https://www.aidoc.com"
+  },
+  {
+    "name": "Alcide",
+    "location": "Tel Aviv",
+    "website": "https://www.alcide.io"
+  },
+  {
+    "name": "Allot",
+    "location": "Hod Hasharon",
+    "website": "https://www.allot.com"
+  },
+  {
+    "name": "Amdocs",
+    "location": "Ra'anana",
+    "website": "https://www.amdocs.com"
+  },
+  {
+    "name": "Anodot",
+    "location": "Ra'anana",
+    "website": "https://www.anodot.com"
+  },
+  {
+    "name": "Answers",
+    "location": "Tel Aviv",
+    "website": "https://www.answers.com"
+  },
+  {
+    "name": "Aorato",
+    "location": "Herzliya",
+    "website": "https://www.aorato.com"
+  },
+  {
+    "name": "Apiiro",
+    "location": "Tel Aviv",
+    "website": "https://apiiro.com"
+  },
+  {
+    "name": "AppsFlyer",
+    "location": "Tel Aviv",
+    "website": "https://www.appsflyer.com"
+  },
+  {
+    "name": "Aqua Security",
+    "location": "Tel Aviv",
+    "website": "https://www.aquasec.com"
+  },
+  {
+    "name": "Argus Cyber Security",
+    "location": "Tel Aviv",
+    "website": "https://argus-sec.com"
+  },
+  {
+    "name": "Armis",
+    "location": "Tel Aviv",
+    "website": "https://www.armis.com"
+  },
+  {
+    "name": "AudioCodes",
+    "location": "Lod",
+    "website": "https://www.audiocodes.com"
+  },
+  {
+    "name": "Autodesk",
+    "location": "Tel Aviv",
+    "website": "https://autodesk.com"
+  },
+  {
+    "name": "Axonius",
+    "location": "Tel Aviv",
+    "website": "https://www.axonius.com"
+  },
+  {
+    "name": "Babylon Health",
+    "location": "Tel Aviv",
+    "website": "https://www.babylonhealth.com"
+  },
+  {
+    "name": "Bet365",
+    "location": "Tel Aviv",
+    "website": "https://www.bet365.com"
+  },
+  {
+    "name": "BeyondTrust",
+    "location": "Tel Aviv",
+    "website": "https://www.beyondtrust.com"
+  },
+  {
+    "name": "BigID",
+    "location": "Tel Aviv",
+    "website": "https://bigid.com"
+  },
+  {
+    "name": "BioCatch",
+    "location": "Tel Aviv",
+    "website": "https://www.biocatch.com"
+  },
+  {
+    "name": "BioLineRx",
+    "location": "Modi'in",
+    "website": "https://www.biolinerx.com"
+  },
+  {
+    "name": "Bizzabo",
+    "location": "Herzliya",
+    "website": "https://bizzabo.com"
+  },
+  {
+    "name": "BlazeMeter",
+    "location": "Tel Aviv",
+    "website": "https://blazemeter.com"
+  },
+  {
+    "name": "BrainStorm Cell Therapeutics",
+    "location": "Petah Tikva",
+    "website": "https://www.brainstorm-cell.com"
+  },
+  {
+    "name": "Brainsway",
+    "location": "Jerusalem",
+    "website": "https://www.brainsway.com"
+  },
+  {
+    "name": "BriefCam",
+    "location": "Modiin",
+    "website": "https://briefcam.com"
+  },
+  {
+    "name": "Bringg",
+    "location": "Tel Aviv",
+    "website": "https://www.bringg.com"
+  },
+  {
+    "name": "Caesars Interactive",
+    "location": "Tel Aviv",
+    "website": "https://www.caesars.com"
+  },
+  {
+    "name": "Camtek",
+    "location": "Migdal HaEmek",
+    "website": "https://www.camtek.com"
+  },
+  {
+    "name": "Can-Fite BioPharma",
+    "location": "Petah Tikva",
+    "website": "https://www.canfite.co.il"
+  },
+  {
+    "name": "Carbon Black",
+    "location": "Tel Aviv",
+    "website": "https://www.carbonblack.com"
+  },
+  {
+    "name": "CardioScale",
+    "location": "Tel Aviv",
+    "website": "https://www.cardioscale.com"
+  },
+  {
+    "name": "Casumo",
+    "location": "Tel Aviv",
+    "website": "https://www.casumo.com"
+  },
+  {
+    "name": "Cato Networks",
+    "location": "Tel Aviv",
+    "website": "https://www.catonetworks.com"
+  },
+  {
+    "name": "Cellebrite",
+    "location": "Petah Tikva",
+    "website": "https://cellebrite.com"
+  },
+  {
+    "name": "Checkmarx",
+    "location": "Tel Aviv",
+    "website": "https://checkmarx.com"
+  },
+  {
+    "name": "Checkpoint Software",
+    "location": "Tel Aviv",
+    "website": "https://www.checkpoint.com"
+  },
+  {
+    "name": "Claroty",
+    "location": "Tel Aviv",
+    "website": "https://claroty.com"
+  },
+  {
+    "name": "ClearSky Security",
+    "location": "Herzliya",
+    "website": "https://www.clearskysec.com"
+  },
+  {
+    "name": "Clew Medical",
+    "location": "Tel Aviv",
+    "website": "https://clewmed.com"
+  },
+  {
+    "name": "Clicktale",
+    "location": "Tel Aviv",
+    "website": "https://www.clicktale.com"
+  },
+  {
+    "name": "Cloudinary",
+    "location": "Petach Tikva",
+    "website": "https://cloudinary.com"
+  },
+  {
+    "name": "Cognata",
+    "location": "Modiin",
+    "website": "https://www.cognata.com"
+  },
+  {
+    "name": "CollPlant",
+    "location": "Ness Ziona",
+    "website": "https://www.collplant.com"
+  },
+  {
+    "name": "CommonSense Robotics",
+    "location": "Tel Aviv",
+    "website": "https://www.commonsensetrobotics.com"
+  },
+  {
+    "name": "Compass",
+    "location": "Tel Aviv",
+    "website": "https://www.compass.com"
+  },
+  {
+    "name": "Compugen",
+    "location": "Holon",
+    "website": "https://www.cgen.com"
+  },
+  {
+    "name": "Conduit",
+    "location": "Tel Aviv",
+    "website": "https://www.conduit.com"
+  },
+  {
+    "name": "Convizit",
+    "location": "Tel Aviv",
+    "website": "https://www.convizit.com"
+  },
+  {
+    "name": "Coralogix",
+    "location": "Yokneam",
+    "website": "https://coralogix.com"
+  },
+  {
+    "name": "Coro",
+    "location": "Tel Aviv",
+    "website": "https://www.coro.net"
+  },
+  {
+    "name": "Cortica",
+    "location": "Tel Aviv",
+    "website": "https://www.cortica.com"
+  },
+  {
+    "name": "Crazy Labs",
+    "location": "Tel Aviv",
+    "website": "https://crazylabs.com"
+  },
+  {
+    "name": "Crisp",
+    "location": "Tel Aviv",
+    "website": "https://www.gocrisp.com"
+  },
+  {
+    "name": "CrowdStrike",
+    "location": "Tel Aviv",
+    "website": "https://www.crowdstrike.com"
+  },
+  {
+    "name": "Cyber-Ark",
+    "location": "Petah Tikva",
+    "website": "https://www.cyberark.com"
+  },
+  {
+    "name": "Cybereason",
+    "location": "Tel Aviv",
+    "website": "https://www.cybereason.com"
+  },
+  {
+    "name": "CyberInt",
+    "location": "Petah Tikva",
+    "website": "https://www.cyberint.com"
+  },
+  {
+    "name": "Cycode",
+    "location": "Tel Aviv",
+    "website": "https://cycode.com"
+  },
+  {
+    "name": "Cylance",
+    "location": "Tel Aviv",
+    "website": "https://www.cylance.com"
+  },
+  {
+    "name": "Cymulate",
+    "location": "Holon",
+    "website": "https://cymulate.com"
+  },
+  {
+    "name": "Datos Health",
+    "location": "Tel Aviv",
+    "website": "https://www.datoshealth.com"
+  },
+  {
+    "name": "Deci",
+    "location": "Tel Aviv",
+    "website": "https://deci.ai"
+  },
+  {
+    "name": "Deep Instinct",
+    "location": "Tel Aviv",
+    "website": "https://www.deepinstinct.com"
+  },
+  {
+    "name": "Dell Israel R&D Center",
+    "location": "Herzliya",
+    "website": "https://dell.com"
+  },
+  {
+    "name": "Demisto",
+    "location": "Tel Aviv",
+    "website": "https://www.demisto.com"
+  },
+  {
+    "name": "Diagnostic Robotics",
+    "location": "Kfar Saba",
+    "website": "https://www.diagnosticrobotics.com"
+  },
+  {
+    "name": "DSP Group",
+    "location": "Herzliya",
+    "website": "https://www.dspg.com"
+  },
+  {
+    "name": "Duda",
+    "location": "Palo Alto",
+    "website": "https://www.duda.co"
+  },
+  {
+    "name": "Dynamic Yield",
+    "location": "Tel Aviv",
+    "website": "https://www.dynamicyield.com"
+  },
+  {
+    "name": "Earnix",
+    "location": "Givatayim",
+    "website": "https://www.earnix.com"
+  },
+  {
+    "name": "eBay Israel Innovation Center",
+    "location": "Tel Aviv",
+    "website": "https://ebay.com"
+  },
+  {
+    "name": "Elbit Systems",
+    "location": "Haifa",
+    "website": "https://elbitsystems.com"
+  },
+  {
+    "name": "ElMindA",
+    "location": "Herzliya",
+    "website": "https://www.elminda.com"
+  },
+  {
+    "name": "Enzymotec",
+    "location": "Migdal HaEmek",
+    "website": "https://www.enzymotec.com"
+  },
+  {
+    "name": "eToro",
+    "location": "Tel Aviv",
+    "website": "https://www.etoro.com"
+  },
+  {
+    "name": "Fabric",
+    "location": "Tel Aviv",
+    "website": "https://fabric.inc"
+  },
+  {
+    "name": "Feedvisor",
+    "location": "Tel Aviv",
+    "website": "https://feedvisor.com"
+  },
+  {
+    "name": "Fiverr",
+    "location": "Tel Aviv",
+    "website": "https://www.fiverr.com"
+  },
+  {
+    "name": "Forter",
+    "location": "Tel Aviv",
+    "website": "https://www.forter.com"
+  },
+  {
+    "name": "Fortinet",
+    "location": "Tel Aviv",
+    "website": "https://www.fortinet.com"
+  },
+  {
+    "name": "Gamefly",
+    "location": "Tel Aviv",
+    "website": "https://corporate.gamefly.com"
+  },
+  {
+    "name": "Gauzy",
+    "location": "Tel Aviv",
+    "website": "https://gauzy.com"
+  },
+  {
+    "name": "Gett",
+    "location": "Tel Aviv",
+    "website": "https://www.gett.com"
+  },
+  {
+    "name": "Given Imaging",
+    "location": "Yokneam",
+    "website": "https://www.givenimaging.com"
+  },
+  {
+    "name": "Global-e",
+    "location": "Petach Tikva",
+    "website": "https://global-e.com"
+  },
+  {
+    "name": "Gong",
+    "location": "Tel Aviv",
+    "website": "https://www.gong.io"
+  },
+  {
+    "name": "Granulate",
+    "location": "Tel Aviv",
+    "website": "https://granulate.io"
+  },
+  {
+    "name": "Guardicore",
+    "location": "Tel Aviv",
+    "website": "https://www.guardicore.com"
+  },
+  {
+    "name": "Guesty",
+    "location": "Tel Aviv",
+    "website": "https://guesty.com"
+  },
+  {
+    "name": "Habana Labs",
+    "location": "Tel Aviv",
+    "website": "https://habana.ai"
+  },
+  {
+    "name": "Healthee",
+    "location": "Tel Aviv",
+    "website": "https://healthee.com"
+  },
+  {
+    "name": "Healthtap",
+    "location": "Tel Aviv",
+    "website": "https://www.healthtap.com"
+  },
+  {
+    "name": "HiBob",
+    "location": "Tel Aviv",
+    "website": "https://www.hibob.com"
+  },
+  {
+    "name": "Homeis",
+    "location": "Tel Aviv",
+    "website": "https://www.homeis.co.il"
+  },
+  {
+    "name": "HoneyBook",
+    "location": "Tel Aviv",
+    "website": "https://honeybook.com"
+  },
+  {
+    "name": "Houzz",
+    "location": "Tel Aviv",
+    "website": "https://houzz.com"
+  },
+  {
+    "name": "Hunters",
+    "location": "Tel Aviv",
+    "website": "https://hunters.security"
+  },
+  {
+    "name": "IBM RD Lab Haifa",
+    "location": "Haifa",
+    "website": "https://ibm.com"
+  },
+  {
+    "name": "Illusive Networks",
+    "location": "Tel Aviv",
+    "website": "https://www.illusivenetworks.com"
+  },
+  {
+    "name": "Imperva",
+    "location": "Tel Aviv",
+    "website": "https://www.imperva.com"
+  },
+  {
+    "name": "Indegy",
+    "location": "Tel Aviv",
+    "website": "https://www.indegy.com"
+  },
+  {
+    "name": "Infinidat",
+    "location": "Herzliya",
+    "website": "https://www.infinidat.com"
+  },
+  {
+    "name": "InspireMD",
+    "location": "Tel Aviv",
+    "website": "https://www.inspiremd.com"
+  },
+  {
+    "name": "Intel",
+    "location": "Kiryat Gat",
+    "website": "https://intel.com"
+  },
+  {
+    "name": "IntSights",
+    "location": "Tel Aviv",
+    "website": "https://intsights.com"
+  },
+  {
+    "name": "Intuition Robotics",
+    "location": "Ramat Gan",
+    "website": "https://www.intuitionrobotics.com"
+  },
+  {
+    "name": "IronSource",
+    "location": "Tel Aviv",
+    "website": "https://www.is.com"
+  },
+  {
+    "name": "ironSource",
+    "location": "Tel Aviv",
+    "website": "https://ironsource.com"
+  },
+  {
+    "name": "Israel Aerospace Industries",
+    "location": "Lod",
+    "website": "https://www.iai.co.il"
+  },
+  {
+    "name": "Itamar Medical",
+    "location": "Caesarea",
+    "website": "https://www.itamar-medical.com"
+  },
+  {
+    "name": "Jelly Button Games",
+    "location": "Tel Aviv",
+    "website": "https://jellybutton.com"
+  },
+  {
+    "name": "JFrog",
+    "location": "Netanya",
+    "website": "https://jfrog.com"
+  },
+  {
+    "name": "JoyTunes",
+    "location": "Tel Aviv",
+    "website": "https://www.joytunes.com"
+  },
+  {
+    "name": "Kaltura",
+    "location": "Tel Aviv",
+    "website": "https://corp.kaltura.com"
+  },
+  {
+    "name": "Kamada",
+    "location": "Ness Ziona",
+    "website": "https://www.kamada.com"
+  },
+  {
+    "name": "Kaminario",
+    "location": "Yokneam",
+    "website": "https://www.kaminario.com"
+  },
+  {
+    "name": "Karyopharm Therapeutics",
+    "location": "Tel Aviv",
+    "website": "https://www.karyopharm.com"
+  },
+  {
+    "name": "Kenshoo",
+    "location": "Tel Aviv",
+    "website": "https://kenshoo.com"
+  },
+  {
+    "name": "Klarna",
+    "location": "Tel Aviv",
+    "website": "https://klarna.com"
+  },
+  {
+    "name": "Lacoon Mobile Security",
+    "location": "Tel Aviv",
+    "website": "https://www.lacoon.com"
+  },
+  {
+    "name": "Landa Digital Printing",
+    "location": "Rehovot",
+    "website": "https://www.landa.com"
+  },
+  {
+    "name": "Legit Security",
+    "location": "Tel Aviv",
+    "website": "https://www.legitsecurity.com"
+  },
+  {
+    "name": "Lemonade",
+    "location": "Tel Aviv",
+    "website": "https://www.lemonade.com"
+  },
+  {
+    "name": "Lightcyber",
+    "location": "Tel Aviv",
+    "website": "https://www.lightcyber.com"
+  },
+  {
+    "name": "Lightricks",
+    "location": "Jerusalem",
+    "website": "https://www.lightricks.com"
+  },
+  {
+    "name": "Live U",
+    "location": "Kfar Saba",
+    "website": "https://liveu.tv"
+  },
+  {
+    "name": "Liveperson",
+    "location": "Tel Aviv",
+    "website": "https://www.liveperson.com"
+  },
+  {
+    "name": "Lumenis",
+    "location": "Yokneam",
+    "website": "https://www.lumenis.com"
+  },
+  {
+    "name": "Lusha",
+    "location": "Tel Aviv",
+    "website": "https://www.lusha.com"
+  },
+  {
+    "name": "Matrix IT",
+    "location": "Herzliya",
+    "website": "https://www.matrix-globalservices.com"
+  },
+  {
+    "name": "Mazor Robotics",
+    "location": "Caesarea",
+    "website": "https://www.mazorrobotics.com"
+  },
+  {
+    "name": "MDClone",
+    "location": "Beer Sheva",
+    "website": "https://www.mdclone.com"
+  },
+  {
+    "name": "Medisafe",
+    "location": "Tel Aviv",
+    "website": "https://www.medisafeapp.com"
+  },
+  {
+    "name": "MediSafe",
+    "location": "Haifa",
+    "website": "https://medisafe.com"
+  },
+  {
+    "name": "Mellanox Technologies",
+    "location": "Yokneam",
+    "website": "https://www.mellanox.com"
+  },
+  {
+    "name": "Microsoft",
+    "location": "Ra'anana",
+    "website": "https://microsoft.com"
+  },
+  {
+    "name": "Minute Media",
+    "location": "Tel Aviv",
+    "website": "https://www.minutemedia.com"
+  },
+  {
+    "name": "Mobileye",
+    "location": "Jerusalem",
+    "website": "https://www.mobileye.com"
+  },
+  {
+    "name": "monday.com",
+    "location": "Tel Aviv",
+    "website": "https://monday.com"
+  },
+  {
+    "name": "Moon Active",
+    "location": "Tel Aviv",
+    "website": "https://www.moonactive.net"
+  },
+  {
+    "name": "Moovit",
+    "location": "Tel Aviv",
+    "website": "https://moovitapp.com"
+  },
+  {
+    "name": "Moovit",
+    "location": "Ness Ziona",
+    "website": "https://moovit.com"
+  },
+  {
+    "name": "Morphisec",
+    "location": "Be'er Sheva",
+    "website": "https://morphisec.com"
+  },
+  {
+    "name": "MyHeritage",
+    "location": "Or Yehuda",
+    "website": "https://www.myheritage.com"
+  },
+  {
+    "name": "Namogoo",
+    "location": "Raanana",
+    "website": "https://namogoo.com"
+  },
+  {
+    "name": "Neura",
+    "location": "Tel Aviv",
+    "website": "https://www.theneura.com"
+  },
+  {
+    "name": "NeuroBlade",
+    "location": "Tel Aviv",
+    "website": "https://www.neuroblade.ai"
+  },
+  {
+    "name": "Nextgam",
+    "location": "Tel Aviv",
+    "website": "https://www.nextgam.com"
+  },
+  {
+    "name": "NextSilicon",
+    "location": "Tel Aviv",
+    "website": "https://www.nextsilicon.com"
+  },
+  {
+    "name": "Nice Systems",
+    "location": "Ra'anana",
+    "website": "https://www.nice.com"
+  },
+  {
+    "name": "Nova Measuring Instruments",
+    "location": "Rehovot",
+    "website": "https://www.novami.com"
+  },
+  {
+    "name": "Novocure",
+    "location": "Haifa",
+    "website": "https://www.novocure.com"
+  },
+  {
+    "name": "Okta",
+    "location": "Tel Aviv",
+    "website": "https://www.okta.com"
+  },
+  {
+    "name": "Oktopost",
+    "location": "Ramat Gan",
+    "website": "https://oktopost.com"
+  },
+  {
+    "name": "Optimove",
+    "location": "Tel Aviv",
+    "website": "https://www.optimove.com"
+  },
+  {
+    "name": "Orca Security",
+    "location": "Tel Aviv",
+    "website": "https://orca.security"
+  },
+  {
+    "name": "OrCam",
+    "location": "Jerusalem",
+    "website": "https://www.orcam.com"
+  },
+  {
+    "name": "Outbrain",
+    "location": "Tel Aviv",
+    "website": "https://www.outbrain.com"
+  },
+  {
+    "name": "Overwolf",
+    "location": "Tel Aviv",
+    "website": "https://overwolf.com"
+  },
+  {
+    "name": "OX Security",
+    "location": "Tel Aviv",
+    "website": "https://www.ox.security"
+  },
+  {
+    "name": "Palantir",
+    "location": "Tel Aviv",
+    "website": "https://palantir.com"
+  },
+  {
+    "name": "Palo Alto Networks",
+    "location": "Tel Aviv",
+    "website": "https://www.paloaltonetworks.com"
+  },
+  {
+    "name": "Papaya Global",
+    "location": "Tel Aviv",
+    "website": "https://www.papayaglobal.com"
+  },
+  {
+    "name": "PayKey",
+    "location": "Tel Aviv",
+    "website": "https://paykey.com"
+  },
+  {
+    "name": "Pepper",
+    "location": "Tel Aviv",
+    "website": "https://www.pepper.co.il"
+  },
+  {
+    "name": "Perrigo",
+    "location": "Tel Aviv",
+    "website": "https://www.perrigo.com"
+  },
+  {
+    "name": "Personetics",
+    "location": "Tel Aviv",
+    "website": "https://personetics.com"
+  },
+  {
+    "name": "Phantom",
+    "location": "Tel Aviv",
+    "website": "https://phantom.us"
+  },
+  {
+    "name": "Ping Identity",
+    "location": "Tel Aviv",
+    "website": "https://www.pingidentity.com"
+  },
+  {
+    "name": "Plarium Global",
+    "location": "Herzeliya Pituah",
+    "website": "https://plarium.com"
+  },
+  {
+    "name": "Playtika",
+    "location": "Herzliya",
+    "website": "https://www.playtika.com"
+  },
+  {
+    "name": "Pluristem",
+    "location": "Haifa",
+    "website": "https://www.pluristem.com"
+  },
+  {
+    "name": "Plus500",
+    "location": "Haifa",
+    "website": "https://www.plus500.com"
+  },
+  {
+    "name": "Pokerstars",
+    "location": "Tel Aviv",
+    "website": "https://www.pokerstars.com"
+  },
+  {
+    "name": "PowToon",
+    "location": "Tel Aviv",
+    "website": "https://powtoon.com"
+  },
+  {
+    "name": "Proofpoint",
+    "location": "Tel Aviv",
+    "website": "https://www.proofpoint.com"
+  },
+  {
+    "name": "Protalix BioTherapeutics",
+    "location": "Carmiel",
+    "website": "https://www.protalix.com"
+  },
+  {
+    "name": "Qualcomm Israel",
+    "location": "Tirat hacarmel",
+    "website": "https://qualcomm.com"
+  },
+  {
+    "name": "Qualys",
+    "location": "Tel Aviv",
+    "website": "https://www.qualys.com"
+  },
+  {
+    "name": "Radware",
+    "location": "Tel Aviv",
+    "website": "https://www.radware.com"
+  },
+  {
+    "name": "RADWIN",
+    "location": "Tel Aviv",
+    "website": "https://radwin.com"
+  },
+  {
+    "name": "Rafael Advanced Defense Systems",
+    "location": "Haifa",
+    "website": "https://www.rafael.co.il"
+  },
+  {
+    "name": "Rapid7",
+    "location": "Tel Aviv",
+    "website": "https://www.rapid7.com"
+  },
+  {
+    "name": "Rapyd",
+    "location": "Tel Aviv",
+    "website": "https://www.rapyd.net"
+  },
+  {
+    "name": "Reali",
+    "location": "Tel Aviv",
+    "website": "https://www.reali.com"
+  },
+  {
+    "name": "RedHill Biopharma",
+    "location": "Tel Aviv",
+    "website": "https://www.redhillbio.com"
+  },
+  {
+    "name": "Riskified",
+    "location": "Tel Aviv",
+    "website": "https://www.riskified.com"
+  },
+  {
+    "name": "Roundforest",
+    "location": "Tel Aviv",
+    "website": "https://roundforest.com"
+  },
+  {
+    "name": "Run:AI",
+    "location": "Tel Aviv",
+    "website": "https://www.run.ai"
+  },
+  {
+    "name": "SafeBreach",
+    "location": "Tel Aviv",
+    "website": "https://safebreach.com"
+  },
+  {
+    "name": "SafeDK",
+    "location": "Tel Aviv",
+    "website": "https://www.safedk.com"
+  },
+  {
+    "name": "SayGames",
+    "location": "Tel Aviv",
+    "website": "https://saygames.com"
+  },
+  {
+    "name": "Scientific Games",
+    "location": "Tel Aviv",
+    "website": "https://www.scientificgames.com"
+  },
+  {
+    "name": "SecBI",
+    "location": "Tel Aviv",
+    "website": "https://www.secbi.com"
+  },
+  {
+    "name": "Secret Double Octopus",
+    "location": "Tel Aviv",
+    "website": "https://doubleoctopus.com"
+  },
+  {
+    "name": "Seculert",
+    "location": "Tel Aviv",
+    "website": "https://www.seculert.com"
+  },
+  {
+    "name": "SecuredTouch",
+    "location": "Tel Aviv",
+    "website": "https://www.securedtouch.com"
+  },
+  {
+    "name": "SecurityScorecard",
+    "location": "Tel Aviv",
+    "website": "https://securityscorecard.com"
+  },
+  {
+    "name": "Sensibo",
+    "location": "Tel Aviv-Yafo",
+    "website": "https://sensibo.com"
+  },
+  {
+    "name": "SentinelOne",
+    "location": "Tel Aviv",
+    "website": "https://www.sentinelone.com"
+  },
+  {
+    "name": "Silicom",
+    "location": "Kfar Saba",
+    "website": "https://www.silicom.co.il"
+  },
+  {
+    "name": "Silk",
+    "location": "Tel Aviv",
+    "website": "https://silk.us"
+  },
+  {
+    "name": "Silverfort",
+    "location": "Tel Aviv",
+    "website": "https://www.silverfort.com"
+  },
+  {
+    "name": "SimilarWeb",
+    "location": "Tel Aviv",
+    "website": "https://similarweb.com"
+  },
+  {
+    "name": "SiSense",
+    "location": "Tel Aviv",
+    "website": "https://sisense.com"
+  },
+  {
+    "name": "Sixgill",
+    "location": "Ramat Gan",
+    "website": "https://www.cybersixgill.com"
+  },
+  {
+    "name": "Skybox Security",
+    "location": "Tel Aviv",
+    "website": "https://www.skyboxsecurity.com"
+  },
+  {
+    "name": "Skycure",
+    "location": "Tel Aviv",
+    "website": "https://www.skycure.com"
+  },
+  {
+    "name": "Snyk",
+    "location": "Tel Aviv",
+    "website": "https://snyk.io"
+  },
+  {
+    "name": "SolarEdge",
+    "location": "Herzliya",
+    "website": "https://www.solaredge.com"
+  },
+  {
+    "name": "Soluto",
+    "location": "Tel Aviv",
+    "website": "https://www.soluto.com"
+  },
+  {
+    "name": "Sookasa",
+    "location": "Tel Aviv",
+    "website": "https://www.sookasa.com"
+  },
+  {
+    "name": "SpotIM",
+    "location": "Tel Aviv",
+    "website": "https://www.spot.im"
+  },
+  {
+    "name": "StackRox",
+    "location": "Tel Aviv",
+    "website": "https://www.stackrox.com"
+  },
+  {
+    "name": "Stratasys",
+    "location": "Rehovot",
+    "website": "https://www.stratasys.com"
+  },
+  {
+    "name": "SuperPlay",
+    "location": "Tel Aviv",
+    "website": "https://www.superplay.co"
+  },
+  {
+    "name": "Syneron Medical",
+    "location": "Yokneam",
+    "website": "https://www.syneron-candela.com"
+  },
+  {
+    "name": "Taboola",
+    "location": "Tel Aviv",
+    "website": "https://www.taboola.com"
+  },
+  {
+    "name": "TabTale",
+    "location": "Tel Aviv",
+    "website": "https://www.tabtale.com"
+  },
+  {
+    "name": "Taro Pharmaceutical",
+    "location": "Haifa Bay",
+    "website": "https://www.taro.com"
+  },
+  {
+    "name": "Teva Pharmaceutical",
+    "location": "Petah Tikva",
+    "website": "https://www.tevapharm.com"
+  },
+  {
+    "name": "ThetaRay",
+    "location": "Hod Hasharon",
+    "website": "https://www.thetaray.com"
+  },
+  {
+    "name": "Tilting Point",
+    "location": "Tel Aviv",
+    "website": "https://tiltingpoint.com"
+  },
+  {
+    "name": "TinyTap",
+    "location": "Tel Aviv",
+    "website": "https://tinytap.com"
+  },
+  {
+    "name": "Tipalti",
+    "location": "Glil Yam",
+    "website": "https://tipalti.com"
+  },
+  {
+    "name": "Torq",
+    "location": "Tel Aviv",
+    "website": "https://torq.io"
+  },
+  {
+    "name": "Totango",
+    "location": "Tel Aviv",
+    "website": "https://totango.com"
+  },
+  {
+    "name": "Tower Semiconductor",
+    "location": "Migdal HaEmek",
+    "website": "https://towersemi.com"
+  },
+  {
+    "name": "Trading212",
+    "location": "Tel Aviv",
+    "website": "https://www.trading212.com"
+  },
+  {
+    "name": "Transmit Security",
+    "location": "Tel Aviv",
+    "website": "https://www.transmitsecurity.com"
+  },
+  {
+    "name": "Trax Technology Solutions",
+    "location": "Tel Aviv",
+    "website": "https://traxretail.com"
+  },
+  {
+    "name": "Trusteer",
+    "location": "Tel Aviv",
+    "website": "https://www.trusteer.com"
+  },
+  {
+    "name": "Twistlock",
+    "location": "Tel Aviv",
+    "website": "https://www.twistlock.com"
+  },
+  {
+    "name": "TytoCare",
+    "location": "Tel Aviv",
+    "website": "https://www.tytocare.com"
+  },
+  {
+    "name": "Unbound Tech",
+    "location": "Petah Tikva",
+    "website": "https://www.unboundtech.com"
+  },
+  {
+    "name": "Varonis",
+    "location": "Tel Aviv",
+    "website": "https://www.varonis.com"
+  },
+  {
+    "name": "Vayyar Imaging",
+    "location": "Yehud",
+    "website": "https://vayyar.com"
+  },
+  {
+    "name": "Verint",
+    "location": "Herzliya",
+    "website": "https://www.verint.com"
+  },
+  {
+    "name": "Via",
+    "location": "Tel Aviv",
+    "website": "https://ridewithvia.com"
+  },
+  {
+    "name": "Vicarius",
+    "location": "Tel Aviv",
+    "website": "https://www.vicarius.io"
+  },
+  {
+    "name": "Viewbix",
+    "location": "Tel Aviv",
+    "website": "https://www.viewbix.com"
+  },
+  {
+    "name": "Violin Memory",
+    "location": "Yokneam",
+    "website": "https://www.violin-memory.com"
+  },
+  {
+    "name": "Vocera",
+    "location": "Tel Aviv",
+    "website": "https://www.vocera.com"
+  },
+  {
+    "name": "Voodoo",
+    "location": "Tel Aviv",
+    "website": "https://voodoo.io"
+  },
+  {
+    "name": "WalkMe",
+    "location": "Tel Aviv",
+    "website": "https://walkme.com"
+  },
+  {
+    "name": "Wandera",
+    "location": "Tel Aviv",
+    "website": "https://www.wandera.com"
+  },
+  {
+    "name": "Waze",
+    "location": "Tel Aviv",
+    "website": "https://www.waze.com"
+  },
+  {
+    "name": "William Hill",
+    "location": "Tel Aviv",
+    "website": "https://www.williamhill.com"
+  },
+  {
+    "name": "Windward",
+    "location": "Tel Aviv",
+    "website": "https://windward.ai"
+  },
+  {
+    "name": "Wix",
+    "location": "Tel Aviv",
+    "website": "https://www.wix.com"
+  },
+  {
+    "name": "Wiz",
+    "location": "Tel Aviv",
+    "website": "https://www.wiz.io"
+  },
+  {
+    "name": "XIV",
+    "location": "Tel Aviv",
+    "website": "https://www.ibm.com/xiv"
+  },
+  {
+    "name": "XM Cyber",
+    "location": "Herzliya",
+    "website": "https://www.xmcyber.com"
+  },
+  {
+    "name": "XtremIO",
+    "location": "Herzliya",
+    "website": "https://www.emc.com/xtremio"
+  },
+  {
+    "name": "Yad2",
+    "location": "Tel Aviv",
+    "website": "https://www.yad2.co.il"
+  },
+  {
+    "name": "Yodlee",
+    "location": "Herzliya",
+    "website": "https://www.yodlee.com"
+  },
+  {
+    "name": "Yotpo",
+    "location": "Tel Aviv",
+    "website": "https://www.yotpo.com"
+  },
+  {
+    "name": "Zebra Medical Vision",
+    "location": "Shefayim",
+    "website": "https://www.zebra-med.com"
+  },
+  {
+    "name": "Zimperium",
+    "location": "Tel Aviv",
+    "website": "https://www.zimperium.com"
+  },
+  {
+    "name": "Zscaler",
+    "location": "Tel Aviv",
+    "website": "https://www.zscaler.com"
+  }
+]
