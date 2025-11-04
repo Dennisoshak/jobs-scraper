@@ -1,6 +1,6 @@
 # Startup Career Page Scraper
 
-A TypeScript-based web scraper that uses Playwright to find and collect career pages from Israeli startup companies.
+A TypeScript-based web scraper that uses Playwright to find and collect career pages and job listings from Israeli startup companies.
 
 ## Features
 
@@ -9,6 +9,10 @@ A TypeScript-based web scraper that uses Playwright to find and collect career p
 - 🔄 **Batch Processing**: Processes companies in batches with configurable delays
 - 📊 **Progress Tracking**: Tracks scraping status (pending, success, failed)
 - 🎯 **Smart Career Page Detection**: Looks for common career page patterns and keywords
+- 🔍 **Job Listing Scraper**: Extracts actual job postings from career pages
+- 🏷️ **Keyword Filtering**: Filter jobs by keywords (Python, React, Senior, etc.)
+- 🤖 **Multi-Platform Support**: Handles Greenhouse, Lever, Workable, Ashby, and custom career pages
+- 🔎 **Search Utility**: Query scraped jobs by keywords
 
 ## Setup
 
@@ -35,28 +39,54 @@ npx playwright install chromium
 
 ## Usage
 
-### Run the scraper
+### Step 1: Scrape Career Pages
 
-```bash
-npm start
-```
+First, find the career pages for all companies:
 
-Or for development with ts-node:
 ```bash
 npm run dev
 ```
 
-### How it works
+This will:
+1. Load companies from `companies.json`
+2. Visit each company website
+3. Find their career page URL
+4. Store results in the database
 
-1. Loads companies from `companies.json`
-2. Inserts them into SQLite database (skips duplicates)
-3. Processes companies in batches
-4. For each company:
-   - Visits the company website
-   - Searches for career page links (careers, jobs, join-us, etc.)
-   - Tests common career page URLs
-   - Stores the result in the database
-5. Adds a 2-second delay between requests to be respectful
+### Step 2: Scrape Job Listings
+
+Now scrape actual job postings from the career pages:
+
+```bash
+# Scrape all jobs
+npm run scrape-jobs
+
+# Scrape jobs with keyword filtering
+npm run scrape-jobs -- -k Python React Senior
+
+# Scrape with custom batch size and delay
+npm run scrape-jobs -- -k Backend -b 20 -d 2000
+```
+
+**Options:**
+- `-k, --keywords <words...>` - Filter jobs by keywords
+- `-b, --batch <number>` - Number of companies to process (default: 10)
+- `-d, --delay <ms>` - Delay between requests in milliseconds (default: 3000)
+
+### Step 3: Search Jobs
+
+Search through scraped jobs in the database:
+
+```bash
+# Search for Python jobs
+npm run search -- Python
+
+# Search for Senior Backend roles
+npm run search -- Senior Backend
+
+# Search for React TypeScript positions
+npm run search -- React TypeScript
+```
 
 ### Database Schema
 
@@ -80,15 +110,33 @@ npm run dev
 - `description`: Job description
 - `scraped_at`: Timestamp
 
-## Configuration
+## Examples
 
-You can modify scraping behavior in `src/index.ts`:
+### Example 1: Find all Python jobs
 
-```typescript
-await scraper.scrapeAll(
-  5,     // Batch size (companies per batch)
-  2000   // Delay in milliseconds between requests
-);
+```bash
+# Step 1: Scrape career pages (one-time)
+npm run dev
+
+# Step 2: Scrape Python jobs
+npm run scrape-jobs -- -k Python
+
+# Step 3: Search results
+npm run search -- Python
+```
+
+### Example 2: Find Senior Backend roles
+
+```bash
+npm run scrape-jobs -- -k Senior Backend Engineer
+npm run search -- Senior Backend
+```
+
+### Example 3: Find ML/AI positions
+
+```bash
+npm run scrape-jobs -- -k "Machine Learning" AI "Data Science"
+npm run search -- Machine Learning
 ```
 
 ## Output
@@ -96,17 +144,27 @@ await scraper.scrapeAll(
 The scraper creates a `careers.db` SQLite database with all results. You can query it using any SQLite client:
 
 ```bash
-sqlite3 careers.db "SELECT name, career_page, status FROM companies WHERE status = 'success';"
+# View all companies with career pages
+sqlite3 careers.db "SELECT name, career_page FROM companies WHERE status = 'success';"
+
+# View all jobs
+sqlite3 careers.db "SELECT c.name, j.title, j.location FROM job_listings j JOIN companies c ON j.company_id = c.id;"
+
+# Search for specific jobs
+sqlite3 careers.db "SELECT * FROM job_listings WHERE title LIKE '%Python%';"
 ```
 
 ## Project Structure
 
 ```
 ├── src/
-│   ├── index.ts       # Main entry point
+│   ├── index.ts       # Main entry point - scrape career pages
+│   ├── scrapeJobs.ts  # Job listing scraper with keyword filtering
+│   ├── searchJobs.ts  # Search utility for querying jobs
 │   ├── database.ts    # Database manager and schema
-│   └── scraper.ts     # Playwright scraper logic
-├── companies.json     # Input data
+│   ├── scraper.ts     # Career page scraper logic
+│   └── jobScraper.ts  # Job listing extraction logic
+├── companies.json     # Input data (326 Israeli startups)
 ├── careers.db         # SQLite database (generated)
 ├── package.json
 ├── tsconfig.json

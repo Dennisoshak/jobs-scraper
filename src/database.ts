@@ -150,6 +150,67 @@ export class DatabaseManager {
     return stmt.get() as { total: number; pending: number; success: number; failed: number };
   }
 
+  getCompaniesWithCareerPages(limit?: number): Company[] {
+    const sql = limit
+      ? `SELECT * FROM companies WHERE status = 'success' AND career_page IS NOT NULL LIMIT ?`
+      : `SELECT * FROM companies WHERE status = 'success' AND career_page IS NOT NULL`;
+    
+    const stmt = this.db.prepare(sql);
+    return (limit ? stmt.all(limit) : stmt.all()) as Company[];
+  }
+
+  getTotalJobCount(): number {
+    const stmt = this.db.prepare('SELECT COUNT(*) as count FROM job_listings');
+    const result = stmt.get() as { count: number };
+    return result.count;
+  }
+
+  searchJobs(keywords: string[], limit: number = 100): JobListing[] {
+    if (keywords.length === 0) {
+      const stmt = this.db.prepare(`
+        SELECT * FROM job_listings
+        ORDER BY scraped_at DESC
+        LIMIT ?
+      `);
+      return stmt.all(limit) as JobListing[];
+    }
+
+    // Build LIKE conditions for each keyword
+    const conditions = keywords.map(() => 
+      '(title LIKE ? OR description LIKE ? OR department LIKE ?)'
+    ).join(' OR ');
+
+    const params: string[] = [];
+    keywords.forEach(keyword => {
+      const pattern = `%${keyword}%`;
+      params.push(pattern, pattern, pattern);
+    });
+    params.push(String(limit));
+
+    const stmt = this.db.prepare(`
+      SELECT * FROM job_listings
+      WHERE ${conditions}
+      ORDER BY scraped_at DESC
+      LIMIT ?
+    `);
+    
+    return stmt.all(...params) as JobListing[];
+  }
+
+  getJobsWithCompanyInfo(limit: number = 100): Array<JobListing & { company_name: string; company_website: string }> {
+    const stmt = this.db.prepare(`
+      SELECT 
+        j.*,
+        c.name as company_name,
+        c.website as company_website
+      FROM job_listings j
+      JOIN companies c ON j.company_id = c.id
+      ORDER BY j.scraped_at DESC
+      LIMIT ?
+    `);
+    return stmt.all(limit) as Array<JobListing & { company_name: string; company_website: string }>;
+  }
+
   close(): void {
     this.db.close();
   }
